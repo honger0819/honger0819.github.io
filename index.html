@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Melaka Lead Sync</title>
+<style>
+  body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;max-width:680px;margin:48px auto;padding:0 20px;line-height:1.6;color:#222}
+  h1{font-size:1.6em}
+  footer{margin-top:40px;color:#666;font-size:0.9em}
+  a{color:#1a73e8}
+</style>
+</head>
+<body>
+<h1>Melaka Lead Sync</h1>
+<p>
+  Melaka Lead Sync is a small, personal automation tool. It is not a public
+  product and is not offered to other users — it exists solely to support
+  the operator's own real-estate sales workflow for the Parkland Avenue
+  project in Melaka, Malaysia.
+</p>
+<h2>What it does</h2>
+<p>
+  The tool periodically checks the operator's own Gmail inbox for automated
+  lead-submission notification emails sent by the project's website
+  (melakaproperty.io). When a matching email is found, it extracts the
+  lead's name and phone number and records them as a new row in the
+  operator's private Google Sheet, so new customer enquiries are tracked in
+  one place without manual copy-pasting.
+</p>
+<h2>Data it accesses</h2>
+<ul>
+  <li><strong>Gmail (read-only)</strong> — used only to search for and read
+      the specific automated lead-notification emails described above.</li>
+  <li><strong>Google Sheets</strong> — used only to write the extracted
+      lead's name and phone number into one specific private spreadsheet
+      owned by the operator.</li>
+</ul>
+<p>
+  No data is sent to, stored on, or shared with any third party. Everything
+  runs locally on the operator's own machine, under the operator's own
+  Google account.
+</p>
+<p>See the <a href="privacy.html">Privacy Policy</a> for details.</p>
+<footer>Melaka Lead Sync &middot; a personal, single-user tool &middot; not a public service</footer>
+</body>
+</html>
